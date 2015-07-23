@@ -1,12 +1,12 @@
 ### Dockerfile for bX containers
 Dockerfile present in the b1, b2 folder is used for launching the b1 and b2 containers.
-- OS - Ubuntu 12.04
+- OS - Ubuntu 14.04
 - Packages installed - quagga libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev rsyslog vlan tcpdump
 
 
 ### Dockerfile for rfvm1 container
 Dockerfile present in the rfvm1 folder is used for launching the rfvm1 container only with all the required settings configured inside the docker image itself. 
-- OS - Ubuntu
+- OS - Ubuntu 14.04
 - Packages installed - quagga libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev rsyslog vlan tcpdump
 - Settings configured - /etc/network/interfaces, /etc/quagga/daemons, /etc/quagga/debian.conf, /etc/sysctl.conf
 - Added run_rfclient.sh script file inside the /usr/sbin folder and provided executable permissions
@@ -15,7 +15,7 @@ Dockerfile present in the rfvm1 folder is used for launching the rfvm1 container
 
 ### Dockerfile for rfvmX containers
 Dockefile present in the rfvmA folder is used for launching the rfvmA, rfvmB, rfvmC and rfvmD containers.  
-- OS - Ubuntu 12.04
+- OS - Ubuntu 14.04
 - Packages installed - quagga libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev rsyslog vlan tcpdump
 - Settings configured - /etc/quagga/daemons, /etc/quagga/debian.conf, /etc/sysctl.conf
 - Added run_rfclient.sh script file inside the /usr/sbin folder and provided executable permissions
