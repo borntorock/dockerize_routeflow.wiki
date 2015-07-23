@@ -22,7 +22,7 @@ Dockefile present in the rfvmA folder is used for launching the rfvmA, rfvmB, rf
 - Created rfclient folder inside the /etc folder and copied the rfclient executable from the build folder inside the /etc/rfclient.
 
 
-### Create file 
+### Create file for launching docker containers
 The create file is used for installing docker on the system, built docker images (named routeflow/bx, routeflow/rfvmy and routeflow/rfvmx) and launches the docker containers (b1, b2, rfvm1, rfvmA, rfvmB, rfvmC, rfvmD) to be used for rftest1 and rftest2.
 
 
